@@ -1,0 +1,42 @@
+body{ 
+    margin:0; 
+    font-family:Arial; 
+    background:#111; 
+    color:white; 
+    text-align:center; 
+    background-image: url("backh.jpg");
+    background-size: cover;    
+} 
+
+.welcome{ 
+    position:relative; 
+    top:-200px; 
+    animation:slideDown 3s ease forwards; 
+    padding:100px; 
+} 
+
+ @keyframes slideDown{ 
+    from{ top: -200px; opacity:0; } 
+    to{ top:0; opacity:1;} } 
+
+h1{ 
+    font-size:100px; 
+    color:red; 
+} 
+
+p{ 
+    font-size:50px; 
+}
+
+a{
+    display: inline-block;  
+    text-decoration: none;
+    font-size: 30px;
+    color: red;
+    transition: 0.3s;
+}
+
+
+a:hover{
+    transform: scale(1.2);
+}

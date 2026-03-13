@@ -1,0 +1,43 @@
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+    margin:0;
+    background:#0f172a;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+.ref-box{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-left:5px solid #007BFF;
+    box-shadow:0 0 5px gray;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.ref-box a{
+    text-decoration:none;
+    color:#007BFF;
+    font-size:18px;
+}
+
+.ref-box a:hover{
+    text-decoration:underline;
+}
+
+.ref-box:hover{
+     transform: scale(1.05);
+}

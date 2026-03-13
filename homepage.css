@@ -1,0 +1,129 @@
+body{
+    margin: 0px;
+    font-family: Arial;
+    background-image: url("backh3.jpg");
+    background-size: cover;
+}
+
+.topnav{
+    background-color: rgb(189, 186, 186);
+    display: flex;
+    gap: 40px;
+}
+
+#logo{
+    background-size: cover;
+}
+
+.menu{
+    display:flex;
+    justify-content:center; 
+    gap:40px;
+}
+
+.a2{
+    text-decoration:none;
+    color:rgb(36,36,36);
+    font-size:20px;
+    padding-top: 30px;
+    transition: 0.3s;
+}
+
+.a2:hover{
+    background-color:gray;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+}
+
+.search-box input{
+    width:150px;
+    height: 30px;      
+    padding:5px;
+    border-radius:5px 0 0 5px;
+    border:1px solid gray;
+}
+
+.search-box button{
+    padding:12px 17px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:0 5px 5px 0;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover{
+    transform: scale(1.2);
+}
+
+.signin{
+    padding-left: 45%;
+}
+
+#a3{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+#signbutton{
+    height: 50px;
+    width: 100px;
+    margin-top:18px;
+    border-radius: 10px;
+    background-color: red;
+}
+
+.welcome{
+    height: 600px;
+    width: 900px;
+    text-align: center;
+    margin: auto;
+    margin-top: 140px;
+}
+
+.learntocode{
+    height: 75px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 120px;
+}
+
+.learntocode2{
+    margin-bottom: 80px;
+    font-size: 30px;
+    color: gold;
+}
+
+
+.search-box2{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.search-box2 input{
+    width:500px;
+    height:40px;
+    padding:5px 15px;
+    border:1px solid gray;
+    border-right:none;
+    border-radius:20px 0 0 20px;
+    outline:none;
+}
+
+.search-box2 button{
+    height:55px;
+    padding:20px 20px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:0 20px 20px 0;
+    cursor:pointer;
+}
